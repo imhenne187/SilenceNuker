@@ -1,0 +1,17 @@
+{
+    "Token": [
+        "MTM5M...",
+        "MTM5... (optional)"
+    ],
+    "whitelist": [
+        "1183551181985960038",
+        "1346947866241011895 (optional)"
+    ],
+    "SpamTexts": [
+        "Nuked by Silence",
+        "Nuked with Silence (optional)"
+    ],
+    "SpamAmount": 10000,
+    "ServerName": "Nuked by Silence",
+    "SpamInviteLink": "discord.gg/9eFf93Kg8D"
+}
